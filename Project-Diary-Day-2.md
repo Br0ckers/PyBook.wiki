@@ -1,4 +1,4 @@
-# Day 2
+# Day Two
 Day of team learning.
 * MongoDB overview
 * Django overview
