@@ -1,4 +1,4 @@
-**# Day One**
+# Day One
 * Tech Stack Baseline
 * Enablers Identified
   - Infrastructure setup
